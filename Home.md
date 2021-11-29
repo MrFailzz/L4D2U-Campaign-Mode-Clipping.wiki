@@ -1,4 +1,4 @@
-# L4D2U-Campaign-Mode-Clipping
+# L4D2U Campaign Mode Clipping
 
 **How do you give feedback?**
 You can discuss your thoughts on the [**L4DNation Discord**](https://discord.gg/SUb5aXUK6g), or if you would prefer you could contact MrFailzz (MrFailzz#2940), Jacob (jcb#9679), or Tsuey (G-Force#7777) directly. You can also comment on this HackMD list. If you are unsure what to give feedback on you can simply state whether you would prefer more player freedom in Campaign mode. However, I would strongly suggest going through the list of proposed changes before forming an opinion.
